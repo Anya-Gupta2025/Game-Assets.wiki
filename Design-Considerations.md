@@ -23,12 +23,24 @@ Overall, my end user is a teenager who enjoys fantasy puzzle games, and would pl
     - It must follow the theme of fantasy and have gems attached to it. 
     - It should be golden. 
     - It should have some leaves in order to match the theme of the chest.
+    - The key should reset on a mountain of coins and gems inside the treasure box.
+    - Dimensions = __x__
 
 
 - Treasure Chest
     - It must have some gems on it (emerald coloured with some gemstone cuts to make it shine)
     - It must have leaves which can sway on it.
     - Must have an ancient, mysterious-looking code-entering medium on it. 
+    - It must have a wooden texture to it, with some chips to make it look ancient.
+    - It should have golden detailing on it (could be an inspiration from Beauty and the Beast).
+    - Dimensions = __x__
+
+
+- Sword which helps lock the treasure chest
+    - Use rigging to make a lock which is openable.
+    - Sword must follow the theme and have gems on it, while looking a bit chipped from aging.
+    - Must have golden detailing as shown in the idea boards I have made earlier.
+    - Dimensions of the sword = __x__
 
 
 ## Implications
