@@ -15,16 +15,18 @@ Overall, my end user is a teenager who enjoys fantasy puzzle games, and would pl
 
 - Rigs
     - One of the rigs should allow the box to open (so the joint of the armateur would be placed on the neck of the treasure chest).
-    - One
-    - Spec3
-- Req2
-    - Spec1
-    - Spec2
-    - Spec3
-- Req3
-    - Spec1
-    - Spec2
-    - Spec3
+    - Some of the rigs would allow the leaves on tops of the chest to sway when there is some wind. 
+    - Some of the rigs would allow the keys on the keypad to get pressed when the player reaches the treasure chest (because in order to escape the room, an individual must find the code to open the treasure chest, get the key inside the chest and unlock the gate). 
+
+- Key Inside the Treasure Chest
+    - It must follow the theme of fantasy and have gems attached to it. 
+    - It should be golden. 
+    - It should have some leaves in order to match the theme of the chest.
+
+- Treasure Chest
+    - It must have some gems on it (emerald coloured with some gemstone cuts to make it shine)
+    - It must have leaves which can sway on it.
+    - Must have an ancient, mysterious-looking code-entering medium on it. 
 
 
 ## Implications
@@ -45,7 +47,7 @@ Overall, my end user is a teenager who enjoys fantasy puzzle games, and would pl
 >I will address this by...
 
 ### Intellectual Property
->Usability is...and is important in my project because…
+>Intellectual property is...and is important in my project because…
 
 >I will address this by...
 
