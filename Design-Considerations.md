@@ -26,6 +26,12 @@ Overall, my end users are teenagers who enjoy fantasy puzzle games, and would pl
     - The key should reset on a mountain of coins and gems inside the treasure box.
     - Dimensions = __x__
 
+<!-- Visual Board Image -->
+&emsp;&emsp;&emsp;&emsp;<img width="20%" alt="image" src="https://github.com/user-attachments/assets/e078e7ca-85bd-4673-94cb-0ded364e956c" />
+
+###### &emsp;&emsp;&emsp;&emsp;&emsp; *Visual Idea Board for Key Design*    
+<br>
+
 
 - Treasure Chest
     - It must have some gems on it (emerald coloured with some gemstone cuts to make it shine)
@@ -34,6 +40,14 @@ Overall, my end users are teenagers who enjoy fantasy puzzle games, and would pl
     - It must have a wooden texture to it, with some chips to make it look ancient.
     - It should have golden detailing on it (could be an inspiration from Beauty and the Beast).
     - Dimensions = __x__
+
+
+<!-- Visual Board Images -->
+&emsp;&emsp;&emsp;&emsp;<img width="20%" alt="visual board for fantasy vibes of chest" src="https://github.com/user-attachments/assets/bd3f7f58-fc09-4424-9e4c-e916e3a84ef9" /> <img width="20%" alt="second visual board for fantasy vibes of chest" src="https://github.com/user-attachments/assets/dde6ab7f-23ba-466a-b151-8d1a819c9bb7" /> 
+<img width="20%" alt="image" src="https://github.com/user-attachments/assets/2f2d0aae-1d50-4a2b-9c5b-0c19ef93db86" />
+
+###### &emsp;&emsp;&emsp;&emsp; *Visual Idea Board (Left: overall design, Middle: golden detailing on the treasure chest, Right: code keypad deisgn)*    
+<br>
 
 
 - Sword which helps lock the treasure chest
@@ -53,12 +67,12 @@ Overall, my end users are teenagers who enjoy fantasy puzzle games, and would pl
 ### Functionality
 >Functionality is about making sure my model actually does what it is supposed to and is important in my project because in a game, my model must be able to function properly for the game to be played successfully.
 
->I will address this by making sure the rigs are working since it is important this chest opens to reveal a key with (which isn't a part of the model but the chest must at least be able to open. To test my rigs, I can go into "pose mode" after selecting all the bones of my design, and testing it using R to rotate and G to move. 
+>I will address this by making sure the rigs are working since it is important this chest opens to reveal a key with. To test my rigs, I can go into "pose mode" after selecting all the bones of my design, and testing it using R to rotate and G to move. 
 
 ### Usability
 >Usability is a measure of how easy and pleasant my design is to use, and is important in my project because this directly impacts how engaged my audience for this game would be while playing it. For example, if my design is really hard to use and complicated, it can deter many end users and decrease engagement. 
 
->I will address this by testing this design out multiple times by myself, and choosing a sample of potential end-users to also test our my design and give feedback. This ensures that my design considers multiple opinions during development and it is usable by a range of end-users. 
+>I will address this by assessing this design multiple times by myself (whether it is too complicated or not, and whether it looks easy to use), and choosing a sample of potential end-users to also test our my design and give feedback. This ensures that my design considers multiple opinions during development and it is usable by a range of end-users. 
 
 ### Intellectual Property
 >Intellectual property are legal rights that protect other people's work, so that is isn't exploited by other creators. This is extremely important in my project because a breach of intellectual property can lead to legal consequences, and it also isn't a supportive action in the creator society. 
