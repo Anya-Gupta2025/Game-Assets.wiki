@@ -23,7 +23,7 @@ Overall, my end users are teenagers who enjoy fantasy puzzle games, and would pl
     - It must follow the theme of fantasy and have gems attached to it. 
     - It should be golden. 
     - It should have some leaves in order to match the theme of the chest.
-    - The key should reset on a mountain of coins and gems inside the treasure box.
+    - The key should rest on a mountain of coins and gems inside the treasure box.
     - Dimensions = __x__
 
 <!-- Visual Board Image -->
