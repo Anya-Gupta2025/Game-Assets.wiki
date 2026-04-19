@@ -23,8 +23,9 @@ Below are the tasks I have Decomposed for my Project:
 |    Placed inside the treasure chest    |     Gemstones decorating the key + golden colour     |     Add metallic or chipped texturing to make it look old    |
 |    Placed on top of coin and gemstones    |     Leaves in the key's design     |     Add glow to it    |
 
+<br>
 
-### Daily Tasks:
+## Daily Tasks:
 
-## Sunday, 19th April:
-    - Make a start on the base of the chest. 
+### Sunday, 19th April:
+- Make a start on the base of the chest. 
