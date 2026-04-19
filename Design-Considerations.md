@@ -29,7 +29,10 @@ Overall, my end users are teenagers who enjoy fantasy puzzle games, and would pl
 <!-- Visual Board Image -->
 &emsp;&emsp;&emsp;&emsp;<img width="20%" alt="image" src="https://github.com/user-attachments/assets/e078e7ca-85bd-4673-94cb-0ded364e956c" />
 
-###### &emsp;&emsp;&emsp;&emsp;&emsp; *Visual Idea Board for Key Design*    
+<p> 
+    &emsp;&emsp;&emsp;&nbsp;&nbsp;
+    <em> Visual Idea Board for Key Design </em>
+</p>
 <br>
 
 
@@ -46,7 +49,10 @@ Overall, my end users are teenagers who enjoy fantasy puzzle games, and would pl
 &emsp;&emsp;&emsp;&emsp;<img width="20%" alt="visual board for fantasy vibes of chest" src="https://github.com/user-attachments/assets/bd3f7f58-fc09-4424-9e4c-e916e3a84ef9" /> <img width="20%" alt="second visual board for fantasy vibes of chest" src="https://github.com/user-attachments/assets/dde6ab7f-23ba-466a-b151-8d1a819c9bb7" /> 
 <img width="20%" alt="image" src="https://github.com/user-attachments/assets/2f2d0aae-1d50-4a2b-9c5b-0c19ef93db86" />
 
-###### &emsp;&emsp;&emsp;&emsp; *Visual Idea Board (Left: overall design, Middle: golden detailing on the treasure chest, Right: code keypad deisgn)*    
+<p> 
+    &emsp;&emsp;&emsp;&nbsp;&nbsp;
+    <em> Visual Idea Board (Left: overall design, Middle: golden detailing on the treasure chest, Right: code keypad deisgn) </em>
+</p>
 <br>
 
 
@@ -59,7 +65,10 @@ Overall, my end users are teenagers who enjoy fantasy puzzle games, and would pl
 <!-- Visual Board Images -->
 &emsp;&emsp;&emsp;&emsp; <img width="20%" alt="image" src="https://github.com/user-attachments/assets/ff0bbd73-2de5-4a22-804d-565e42ba77e1" />
 
-###### &emsp;&emsp;&emsp;&emsp;&emsp; *Visual Idea Board for Sword Design*    
+<p> 
+    &emsp;&emsp;&emsp;&nbsp;&nbsp;
+    <em> Visual Idea Board for Sword Design </em>
+</p>
 <br>
 
 
