@@ -8,13 +8,13 @@ The game I am building this asset is going to be an escape room with a particula
 
 As a result, my end users would be individuals who are interested in playing a puzzle game such as an escape room game, and they would be interested in fantasy (since I am just focusing on the fantasy escape room for now). Moreover, I would target this game towards teenagers (ages between 13 and 18), but there might be some adult end users as well, but I will prioritise altering my treasure chest to fit the requirements for teenagers. I think this escape room game could be played on any device, but to make it accessible for this audience, I would target it for computers and PCs. Other enjoyed themes that I should incorporate into my design could be mysterious aspects (such as maybe some spikes to make it seem slightly scary), a sword (to add a magical adventure ambience to the game), etc.
 
-Overall, my end user is a teenager who enjoys fantasy puzzle games, and would play this game on a computer/PC. 
+Overall, my end users are teenagers who enjoy fantasy puzzle games, and would play this game on a computer/PC. 
 
 
 ## Requirements
 
 - Rigs
-    - One of the rigs should allow the box to open (so the joint of the armateur would be placed on the neck of the treasure chest).
+    - One of the rigs should allow the box to open (so the joint of the armature would be placed on the neck of the treasure chest).
     - Some of the rigs would allow the leaves on tops of the chest to sway when there is some wind. 
     - Some of the rigs would allow the keys on the keypad to get pressed when the player reaches the treasure chest (because in order to escape the room, an individual must find the code to open the treasure chest, get the key inside the chest and unlock the gate). 
 
@@ -51,17 +51,17 @@ Overall, my end user is a teenager who enjoys fantasy puzzle games, and would pl
 >I will address this by making an idea board to give me a rough overview of my theme, so that it stays consistent throughout my model.
 
 ### Functionality
->Functionality is about making sure my model actually does what it is supposed to and is important in my project because…
+>Functionality is about making sure my model actually does what it is supposed to and is important in my project because in a game, my model must be able to function properly for the game to be played successfully.
 
->I will address this by...
+>I will address this by making sure the rigs are working since it is important this chest opens to reveal a key with (which isn't a part of the model but the chest must at least be able to open. To test my rigs, I can go into "pose mode" after selecting all the bones of my design, and testing it using R to rotate and G to move. 
 
 ### Usability
->Usability is...and is important in my project because…
+>Usability is a measure of how easy and pleasant my design is to use, and is important in my project because this directly impacts how engaged my audience for this game would be while playing it. For example, if my design is really hard to use and complicated, it can deter many end users and decrease engagement. 
 
->I will address this by...
+>I will address this by testing this design out multiple times by myself, and choosing a sample of potential end-users to also test our my design and give feedback. This ensures that my design considers multiple opinions during development and it is usable by a range of end-users. 
 
 ### Intellectual Property
->Intellectual property is...and is important in my project because…
+>Intellectual property are legal rights that protect other people's work, so that is isn't exploited by other creators. This is extremely important in my project because a breach of intellectual property can lead to legal consequences, and it also isn't a supportive action in the creator society. 
 
->I will address this by...
+>I will address this by taking inspiration by always adding my touch of creativity to prevent copying any one else's work even by mistake. 
 
