@@ -24,3 +24,7 @@ Below are the tasks I have Decomposed for my Project:
 |    Placed on top of coin and gemstones    |     Leaves in the key's design     |     Add glow to it    |
 
 
+### Daily Tasks:
+
+## Sunday, 19th April:
+    - Make a start on the base of the chest. 
