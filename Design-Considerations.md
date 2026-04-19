@@ -56,6 +56,12 @@ Overall, my end users are teenagers who enjoy fantasy puzzle games, and would pl
     - Must have golden detailing as shown in the idea boards I have made earlier.
     - Dimensions of the sword = __x__
 
+<!-- Visual Board Images -->
+&emsp;&emsp;&emsp;&emsp; <img width="20%" alt="image" src="https://github.com/user-attachments/assets/ff0bbd73-2de5-4a22-804d-565e42ba77e1" />
+
+###### &emsp;&emsp;&emsp;&emsp;&emsp; *Visual Idea Board for Sword Design*    
+<br>
+
 
 ## Implications
 
