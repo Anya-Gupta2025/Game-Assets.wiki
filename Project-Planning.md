@@ -42,7 +42,7 @@ Below are the tasks I have Decomposed for my Project:
 # Final Notes After Development:
 - I couldn't add the golden chains as I didn't have enough time but it can be definitely added onto the chest in the future.
 
-- For the sword's animation, rather than it simply falling to the ground, I decided to make the animation even more interesting by making the sword pulse and move around before resting on the grass ground. Additionally, I decided to not add leaves on the sword because it looked really crowded and wasn't very aesthetically pleasing.
+- For the sword's animation, rather than it simply falling to the ground, I decided to make the animation even more interesting by making the sword pulse and move around before resting on the grass ground. Additionally, I decided to not add leaves on the sword because it looked really crowded and wasn't very aesthetically pleasing. Moreover, to make the sword lock the chest, I made it double-bladed which not only helped the mechanism, but also added a scary and unique undertone to the model. 
 
 - For the key, I decided to not add the glow as I thought it might make things look crowded and I wanted to keep the chest looking realistic. 
 
