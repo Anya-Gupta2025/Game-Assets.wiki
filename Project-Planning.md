@@ -40,12 +40,12 @@ Below are the tasks I have Decomposed for my Project:
 
 
 # Final Notes After Development:
-- I couldn't add the golden chains as I didn't have enough time but it can be definitely added onto the chest in the future.
+- I couldn't add the golden chains as I didn't have enough time but they can definitely be added onto the chest in the future.
 
 - For the sword's animation, rather than it simply falling to the ground, I decided to make the animation even more interesting by making the sword pulse and move around before resting on the grass ground. Additionally, I decided to not add leaves on the sword because it looked really crowded and wasn't very aesthetically pleasing. Moreover, to make the sword lock the chest, I made it double-bladed which not only helped the mechanism, but also added a scary and unique undertone to the model. 
 
 - For the key, I decided to not add the glow as I thought it might make things look crowded and I wanted to keep the chest looking realistic. 
 
-- Lastly, when animating the coin, I encountered multiple problems such as too large file (exceed 100MB) due to the physics that had to be calculated for each of the small coins. As a result, I decided to keep things simple and leave it unanimated. However, instead, to make it look natural, I used physics to makes the coins fall naturally on the treasure chest and freeze their location. Next, I removed the physics to make the file less heavy. This allowed the coins in the chest to look natural and random. 
+- Lastly, when animating the coin, I encountered multiple problems such as a too-large file (exceeding 100MB) due to the physics that had to be calculated for each of the small coins. As a result, I decided to keep things simple and leave it unanimated. However, instead, to make it look natural, I used physics to make the coins fall naturally on the treasure chest and freeze their location. Next, I removed the physics to make the file less heavy. This allowed the coins in the chest to look natural and random. 
 
 - To make the leaves random on the chest and the key, I used the bezier curve and drew on the vines. Moreover, I animated this in a clever way without too much computer processing, using the deform modifier and an empty. 
